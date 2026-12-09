@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#102b48">
+
+        <title>OpenPath — Your Path. Your Future.</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div class="app" id="app">
+
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar" id="sidebar">
+
+                <!-- Brand Logo -->
+                <div class="brand">
+                    <div class="brand-icon">⌁</div>
+                    <div>
+                        <div class="brand-name">
+                            Open<span>Path</span>
+                        </div>
+                        <div class="brand-sub">
+                            YOUR FUTURE STARTS HERE
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Navigation -->
+                <nav id="nav">
+                    <div class="nav-label">WORKSPACE</div>
+                    <button class="nav-btn active" data-page="dashboard">
+                        <span class="nav-ico">▦</span>
+                        Dashboard
+                    </button>
+
+                    <button class="nav-btn" data-page="explore">
+                        <span class="nav-ico">⌕</span>
+                        Explore Opportunities
+                    </button>
+
+                    <button class="nav-btn" data-page="scholarships">
+                        <span class="nav-ico">✦</span>
+                        Scholarships
+                    </button>
+
+                    <button class="nav-btn" data-page="careers">
+                        <span class="nav-ico">▣</span>
+                        Internships & Careers
+                    </button>
+
+                    <button class="nav-btn" data-page="tracker">
+                        <span class="nav-ico">☷</span>
+                        Application Tracker
+                    </button>
+
+                    <button class="nav-btn" data-page="calendar">
+                        <span class="nav-ico">▦</span>
+                        Deadline Calendar
+                    </button>
+
+                    <button class="nav-btn" data-page="resources">
+                        <span class="nav-ico">▤</span>
+                        Resource Library
+                    </button>
+
+                    <button class="nav-btn" data-page="pathways">
+                        <span class="nav-ico">⌁</span>
+                        Career Pathways
+                    </button>
+
+                    <!-- Account Navigation -->
+                    <div class="nav-label">MY ACCOUNT</div>
+                    <button class="nav-btn" data-page="profile">
+                        <span class="nav-ico">◉</span>
+                        My Profile & Skills
+                    </button>
+
+                    <button class="nav-btn" data-page="settings">
+                        <span class="nav-ico">⚙</span>
+                        Settings
+                    </button>
+                </nav>
+
+                <!-- Sidebar Bottom / Administration -->
+                <div class="sidebar-bottom">
+                    <div class="demo-tag">
+                        PLATFORM MANAGEMENT
+                    </div>
+                    <button class="nav-btn" data-page="admin">
+                        <span class="nav-ico">▣</span>
+                        Administrator Panel
+                    </button>
+
+                    <button class="nav-btn" id="role-toggle">
+                        <span class="nav-ico">⇄</span>
+                        Switch to Administrator
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Mobile Navigation Overlay -->
+            <div class="mobile-overlay" id="mobile-overlay"></div>
+
+            <!-- Main Application Area -->
+            <main class="main">
+
+                <!-- Top Navigation Bar -->
+                <header class="topbar">
+                    <div class="top-left">
+
+                        <!-- Mobile Menu Button -->
+                        <button class="mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                            ☰
+                        </button>
+
+                        <!-- Global Search -->
+                        <div class="search">
+                            <span>⌕</span>
+                            <input id="global-search" placeholder="Search opportunities, resources…" aria-label="Search OpenPath">
+
+                            <button class="btn secondary" id="global-go">
+                                Go
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Top Right Controls -->
+                    <div class="top-right">
+
+                        <!-- Notifications -->
+                        <button class="top-link" id="notifications" aria-label="Notifications">
+                            ♧
+                            <span id="notif-count">3</span>
+                        </button>
+
+                        <!-- User Role -->
+                        <span class="small muted role-label" id="role-label">
+                            Student view
+                        </span>
+
+                        <!-- User Avatar -->
+                        <div class="avatar" id="avatar">JS</div>
+                    </div>
+                </header>
+
+                <!-- Dynamic Page Content -->
+                <main class="content" id="content" aria-live="polite"></main>
+
+                <!-- Footer -->
+                <footer class="footer">
+                    OPENPATH · YOUR PATH. YOUR FUTURE. · EXPLORE. APPLY. ACHIEVE.
+                </footer>
+            </main>
+        </div>
+
+        <!-- Modal / Interaction Overlay -->
+        <div id="overlay"></div>
+
+        <!-- JavaScript -->
+        <script src="script.js" defer></script>
+    </body>
+</html>
