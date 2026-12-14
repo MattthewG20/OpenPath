@@ -438,7 +438,7 @@
         return `${head('MY PROGRESS', 'Application tracker', 'Keep every application organized from first step to final decision.', '<button class="btn" id="add-app">＋ Add application</button>')}<div class="grid stats">${stat('◷', 'Not started', apps.filter(a => a.status === 'Not Started').length, 'To begin')}${stat('✎', 'In progress', apps.filter(a => a.status === 'In Progress').length, 'Being prepared')}${stat('✓', 'Submitted', apps.filter(a => a.status === 'Submitted').length, 'Awaiting response')}${stat('★', 'Accepted', apps.filter(a => a.status === 'Accepted').length, 'Congratulations')}</div><div class="card"><div class="row"><h2>Your applications</h2><select id="tracker-filter" class="field" style="width:auto"><option>All statuses</option>${['Not Started', 'In Progress', 'Submitted', 'Accepted', 'Rejected'].map(s => `<option>${s}</option>`).join('')}</select></div><div class="table-wrap section"><table><thead><tr><th>Opportunity</th><th>Deadline</th><th>Status</th><th>Notes</th><th>Action</th></tr></thead><tbody id="app-rows">${appRows()}</tbody></table></div></div>`;
     }
 
-        // Deadline calendar
+    // Deadline calendar
     function calendar() {
         let first = new Date(calYear, calMonth, 1).getDay();
         let count = new Date(calYear, calMonth + 1, 0).getDate();
