@@ -24,9 +24,6 @@ body {
 }
 button,input,select,textarea {
     font:inherit
-
-button, input, select, textarea {
-    font: inherit;
 }
 button {
     cursor:pointer
@@ -694,8 +691,6 @@ td {
 .mobile-overlay {
     display:none
 }
-@media(max-width:1000px) {
-
 
 /* ==========================================   20. Responsive Design Tablets and Smaller Screens  ========================================== */
 
@@ -718,7 +713,6 @@ td {
         grid-template-columns:repeat(2,minmax(0,1fr))
     }
 }
-@media(max-width:700px) {
 
 
 /* ==========================================   21. Responsive Design for Mobile Devices  ========================================== */
