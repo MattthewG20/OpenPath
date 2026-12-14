@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102b48">
+    <title>OpenPath — Internships & Careers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="careers">
+    <div class="app" id="app">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-icon">⌁</div>
+                <div>
+                    <div class="brand-name">Open<span>Path</span></div>
+                    <div class="brand-sub">YOUR FUTURE STARTS HERE</div>
+                </div>
+            </div>
+            <nav id="nav" aria-label="Main navigation">
+                <div class="nav-label">WORKSPACE</div>
+                <a class="nav-btn" data-page="dashboard" href="index.html"><span class="nav-ico">▦</span>Dashboard</a><a class="nav-btn" data-page="explore" href="explore.html"><span class="nav-ico">⌕</span>Explore Opportunities</a><a class="nav-btn" data-page="scholarships" href="scholarships.html"><span class="nav-ico">✦</span>Scholarships</a><a class="nav-btn active" data-page="careers" href="careers.html"><span class="nav-ico">▣</span>Internships & Careers</a><a class="nav-btn" data-page="tracker" href="tracker.html"><span class="nav-ico">☷</span>Application Tracker</a><a class="nav-btn" data-page="calendar" href="calendar.html"><span class="nav-ico">▦</span>Deadline Calendar</a><a class="nav-btn" data-page="resources" href="resources.html"><span class="nav-ico">▤</span>Resource Library</a><a class="nav-btn" data-page="pathways" href="pathways.html"><span class="nav-ico">⌁</span>Career Pathways</a><div class="nav-label">MY ACCOUNT</div><a class="nav-btn" data-page="profile" href="profile.html"><span class="nav-ico">◉</span>My Profile & Skills</a><a class="nav-btn" data-page="settings" href="settings.html"><span class="nav-ico">⚙</span>Settings</a>
+            </nav>
+            <div class="sidebar-bottom">
+            <div class="demo-tag">PLATFORM MANAGEMENT</div>
+            <a class="nav-btn" data-page="admin" href="admin.html"><span class="nav-ico">▣</span>Administrator Panel</a>
+            <button class="nav-btn" id="role-toggle" type="button"><span class="nav-ico">⇄</span>Switch to Administrator</button>
+        </div>
+        </aside>
+
+        <div class="mobile-overlay" id="mobile-overlay"></div>
+
+        <main class="main">
+            <header class="topbar">
+                <div class="top-left">
+                    <button class="mobile-menu" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+                    <div class="search">
+                        <span>⌕</span>
+                        <input id="global-search" placeholder="Search opportunities, resources…" aria-label="Search OpenPath">
+                        <button class="btn secondary" id="global-go" type="button">Go</button>
+                    </div>
+                </div>
+                <div class="top-right">
+                    <button class="top-link" id="notifications" type="button" aria-label="Notifications">♧ <span id="notif-count">3</span></button>
+                    <span class="small muted role-label" id="role-label">Student view</span>
+                    <div class="avatar" id="avatar">JS</div>
+                </div>
+            </header>
+
+            <main class="content" id="content" aria-live="polite"></main>
+            <footer class="footer">OPENPATH · YOUR PATH. YOUR FUTURE. · EXPLORE. APPLY. ACHIEVE.</footer>
+        </main>
+    </div>
+
+    <div id="overlay"></div>
+    <script src="script.js" defer></script>
+</body>
+</html>
