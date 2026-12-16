@@ -33,15 +33,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     outline-offset:2px
 }
 
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-    outline: 3px solid #22c8e866;
-    outline-offset: 2px;
-}
 
 
 /* ==========================================   2. Main Application Layout   ========================================== */
 
 .app {
+    width:100%;
     min-height:100vh;
     display:flex
 }
@@ -145,12 +142,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .main {
     margin-left:250px;
-    width:calc(100% - 250px);
+    flex:1 1 0;
+    width:auto;
     min-width:0;
     display:flex;
     flex-direction:column
 }
 .topbar {
+    width:100%;
+    flex:0 0 auto;
     height:68px;
     background:#fff;
     border-bottom:1px solid var(--line);
@@ -701,7 +701,8 @@ td {
     }
     .main {
         margin-left:220px;
-        width:calc(100% - 220px)
+        flex:1 1 0;
+        width:auto
     }
     .content {
         padding:22px
@@ -739,6 +740,7 @@ td {
     }
     .main {
         margin-left:0;
+        flex:1 1 0;
         width:100%
     }
     .topbar {
@@ -919,3 +921,35 @@ td {
         font-size: 21px;
     }
 }
+
+
+/* OpenPath feature additions */
+.deadline-link { cursor:pointer; color:inherit; font:inherit; }
+.deadline-link:hover { color:var(--blue); background:rgba(8,127,229,.06)!important; }
+.day-event { display:block; width:100%; border:0; border-radius:5px; padding:3px 4px; margin-top:4px; background:#e8f4ff; color:#07599c; text-align:left; font-size:10px; cursor:pointer; }
+.link-button { border:0; background:transparent; color:var(--blue); font-weight:700; cursor:pointer; }
+body.dark-mode { --bg:#101b29; --white:#172638; --ink:#e7eef6; --muted:#a8b8c9; --line:#304257; --shadow:0 8px 28px #0005; background:var(--bg); color:var(--ink); }
+body.dark-mode .topbar, body.dark-mode .card, body.dark-mode .op-card, body.dark-mode .stat, body.dark-mode .modal { background:#172638; color:var(--ink); border-color:var(--line); }
+body.dark-mode .search, body.dark-mode .field { background:#102030; color:var(--ink); border-color:#3a5068; }
+body.dark-mode .hero { background:linear-gradient(120deg,#102b48,#17496d); }
+body.dark-mode .day-event { background:#203e59; color:#bde5ff; }
+body.compact-mode .card, body.compact-mode .op-card { padding:12px; }
+body.compact-mode .section { margin-top:12px; }
+.login-page { min-height:100vh; display:grid; place-items:center; padding:24px; background:linear-gradient(135deg,#eaf2f9,#f6f9fc); }
+.login-shell { width:min(920px,100%); display:grid; grid-template-columns: .9fr 1.1fr; background:#fff; border-radius:22px; overflow:hidden; box-shadow:0 24px 70px #102b4820; }
+.login-brand { background:#102b48; color:#fff; padding:54px 42px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+.login-brand .brand-icon { margin-bottom:18px; }
+.login-brand .brand-name { font-size:34px; }
+.login-brand p { color:#c5d8e9; margin-top:24px; max-width:250px; }
+.login-card { padding:42px; }
+.login-card h1 { margin:8px 0; }
+.login-card form { margin-top:24px; }
+.login-card label { display:grid; gap:7px; font-weight:650; }
+.auth-switch { margin-top:20px; }
+.auth-message { color:#16844b; min-height:20px; font-size:13px; }
+.auth-message.error { color:#bd3333; }
+.saved-accounts { margin-top:24px; }
+.saved-account { width:100%; display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left; padding:12px; margin-top:8px; border:1px solid var(--line); border-radius:10px; background:#f8fbfd; cursor:pointer; }
+.saved-account small { display:block; color:#6c7d90; margin-top:3px; }
+.security-note { margin-top:24px; line-height:1.5; }
+@media(max-width:700px) { .login-shell { grid-template-columns:1fr; } .login-brand { padding:28px; } .login-card { padding:26px; } }
