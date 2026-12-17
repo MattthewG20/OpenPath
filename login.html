@@ -1,91 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <meta content="#102b48" name="theme-color"/>
-  <title>
-   OpenPath &mdash; Sign in
-  </title>
-  <link href="styles.css" rel="stylesheet"/>
- </head>
- <body class="login-page">
-  <main class="login-shell">
-   <section class="login-brand">
-    <div class="brand-icon">
-     ⌁
-    </div>
-    <div class="brand-name">
-     Open
-     <span>
-      Path
-     </span>
-    </div>
-    <div class="brand-sub">
-     YOUR FUTURE STARTS HERE
-    </div>
-    <p>
-     Your next opportunity starts with a path.
-    </p>
-   </section>
-   <section class="login-card">
-    <div class="eyebrow">
-     WELCOME TO OPENPATH
-    </div>
-    <h1 id="auth-title">
-     Sign in
-    </h1>
-    <p class="muted small">
-     Sign in to continue, or create a student or administrator demo account.
-    </p>
-    <div class="auth-message" id="auth-message" role="status">
-    </div>
-    <form class="grid" id="auth-form">
-     <label>
-      Email address
-      <input autocomplete="username" class="field" name="email" placeholder="you@example.com" required="" type="email"/>
-     </label>
-     <label>
-      Password
-      <input autocomplete="current-password" class="field" minlength="4" name="password" placeholder="Enter password" required="" type="password"/>
-     </label>
-     <div hidden="" id="register-fields">
-      <label>
-       Your name
-       <input autocomplete="name" class="field" name="name" placeholder="Full name"/>
-      </label>
-      <label>
-       Account type
-       <select class="field" name="role">
-        <option>
-         Student
-        </option>
-        <option>
-         Administrator
-        </option>
-       </select>
-      </label>
-     </div>
-     <button class="btn" id="auth-submit">
-      Sign in
-     </button>
-    </form>
-    <p class="auth-switch">
-     <span id="auth-switch-text">
-      New to OpenPath?
-     </span>
-     <button class="link-button" id="auth-toggle" type="button">
-      Create an account
-     </button>
-    </p>
-    <div class="saved-accounts" id="saved-accounts">
-    </div>
-    <p class="small muted security-note">
-     Prototype notice: accounts are stored only in this browser for demonstration. Do not use a real password or sensitive personal information. This is not secure production authentication.
-    </p>
-   </section>
-  </main>
-  <script defer="" src="auth.js">
-  </script>
- </body>
+     <head>
+          <meta charset="utf-8"/>
+          <meta content="width=device-width,initial-scale=1" name="viewport"/>
+          <meta content="#102b48" name="theme-color"/>
+          <title>
+               OpenPath &mdash; Sign in
+          </title>
+          <link href="styles.css" rel="stylesheet"/>
+     </head>
+     <body class="login-page">
+          <main class="login-shell">
+               <section class="login-brand">
+                    <div class="brand-icon">
+                         ⌁
+                    </div>
+                    <div class="brand-name">
+                         Open
+                         <span>
+                              Path
+                         </span>
+                    </div>
+                    <div class="brand-sub">
+                         YOUR FUTURE STARTS HERE
+                    </div>
+                    <p>
+                         Your next opportunity starts with a path.
+                    </p>
+               </section>
+               <section class="login-card">
+                    <div class="eyebrow">
+                         WELCOME TO OPENPATH
+                    </div>
+                    <h1 id="auth-title">
+                         Sign in
+                    </h1>
+                    <p class="muted small">
+                         Sign in to continue, or create a student or administrator demo account.
+                    </p>
+                    <div class="auth-message" id="auth-message" role="status">
+                    </div>
+                    <form class="grid" id="auth-form">
+                         <label>
+                              Email address
+                              <input autocomplete="username" class="field" name="email" placeholder="you@example.com" required="" type="email"/>
+                         </label>
+                         <label>
+                              Password
+                              <input autocomplete="current-password" class="field" minlength="4" name="password" placeholder="Enter password" required="" type="password"/>
+                         </label>
+                         <div hidden="" id="register-fields">
+                              <label>
+                                   Your name
+                                   <input autocomplete="name" class="field" name="name" placeholder="Full name"/>
+                              </label>
+                              <label>
+                                   Account type
+                                   <select class="field" name="role">
+                                        <option>
+                                             Student
+                                        </option>
+                                        <option>
+                                             Administrator
+                                        </option>
+                                   </select>
+                              </label>
+                         </div>
+                         <button class="btn" id="auth-submit">
+                              Sign in
+                         </button>
+                    </form>
+                    <p class="auth-switch">
+                         <span id="auth-switch-text">
+                              New to OpenPath?
+                         </span>
+                         <button class="link-button" id="auth-toggle" type="button">
+                              Create an account
+                         </button>
+                    </p>
+                    <div class="saved-accounts" id="saved-accounts">
+                    </div>
+                    <p class="small muted security-note">
+                         Prototype notice: accounts are stored only in this browser for demonstration. Do not use a real password or sensitive personal information. This is not secure production authentication.
+                    </p>
+               </section>
+          </main>
+          <script defer="" src="auth.js">
+          </script>
+     </body>
 </html>
